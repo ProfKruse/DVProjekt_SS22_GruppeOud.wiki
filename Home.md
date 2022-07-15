@@ -1,1 +1,1 @@
-Link to Original Wiki der Projektgruppe (https://github.com/som-ould/rentalCar/wiki)
+[Link to Original Wiki der Projektgruppe](https://github.com/som-ould/rentalCar/wiki)
