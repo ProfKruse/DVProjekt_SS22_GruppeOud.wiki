@@ -1,1 +1,0 @@
-[Original ProjektWiki](https://github.com/som-ould/rentalCar/wiki)
