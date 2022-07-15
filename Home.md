@@ -1,1 +1,1 @@
-Welcome to the DVProjekt_SS22_GruppeOud wiki!
+Link to Original Wiki[Wiki im Original](https://github.com/som-ould/rentalCar/wiki)
